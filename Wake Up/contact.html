@@ -1,0 +1,185 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="تواصل مع Wake Up للسياحة العلاجية في مصر. احجز استشارتك أو فحص PET-CT عبر نموذج التواصل الآمن أو عبر واتساب.">
+    <meta name="keywords" content="تواصل معنا, حجز استشارة طبية, اتصال Wake Up, السياحة العلاجية">
+    
+    <!-- Open Graph SEO -->
+    <meta property="og:title" content="تواصل معنا | Wake Up">
+    <meta property="og:description" content="نحن هنا للرد على استفساراتك وتلبية احتياجاتك الطبية على مدار الساعة.">
+    <meta property="og:type" content="website">
+    
+    <title>تواصل معنا | Wake Up</title>
+
+    <!-- JSON-LD Structured Data for Contact Page -->
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "ContactPage",
+      "name": "Contact Wake Up Medical Tourism",
+      "description": "Contact page for medical consultations and PET-CT bookings.",
+      "mainEntity": {
+        "@type": "MedicalBusiness",
+        "name": "Wake Up Medical Tourism",
+        "telephone": "+201000000000",
+        "email": "info@weekup-medical.com"
+      }
+    }
+    </script>
+
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Tajawal:wght@300;400;500;700;800&display=swap" rel="stylesheet">
+    <!-- FontAwesome for Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <!-- Navbar -->
+    <nav class="navbar">
+        <div class="container nav-container">
+            <div class="logo">
+                <a href="index.html" style="color: inherit; text-decoration: none;"><i class="fa-solid fa-heart-pulse"></i> Wake Up</a>
+            </div>
+            <ul class="nav-links">
+                <li><a href="index.html">الرئيسية</a></li>
+                <li><a href="services.html">خدماتنا</a></li>
+                <li><a href="pet-ct.html">PET-CT</a></li>
+                <li><a href="gallery.html">معرض الصور</a></li>
+                <li><a href="contact.html" class="btn-primary-small">تواصل معنا</a></li>
+            </ul>
+            <div class="hamburger">
+                <i class="fa-solid fa-bars"></i>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Contact Section -->
+    <section id="contact" class="contact-section" style="padding-top: 120px;">
+        <div class="container">
+            <div class="contact-wrapper">
+                <div class="contact-info">
+                    <h2>تواصل معنا الآن</h2>
+                    <p>نحن هنا للرد على كافة استفساراتك وتلبية احتياجاتك الطبية على مدار الساعة.</p>
+
+                    <div class="contact-methods">
+                        <div class="method">
+                            <div class="method-icon"><i class="fa-solid fa-phone"></i></div>
+                            <div class="method-details">
+                                <h4>اتصل بنا</h4>
+                                <a href="tel:+201000000000" dir="ltr">+20 100 000 0000</a>
+                                <a href="tel:+201111111111" dir="ltr">+20 111 111 1111</a>
+                            </div>
+                        </div>
+                        <div class="method">
+                            <div class="method-icon"><i class="fa-solid fa-location-dot"></i></div>
+                            <div class="method-details">
+                                <h4>مقر الشركة</h4>
+                                <p>القاهرة، مصر (المركز الرئيسي)</p>
+                            </div>
+                        </div>
+                        <div class="method">
+                            <div class="method-icon"><i class="fa-solid fa-envelope"></i></div>
+                            <div class="method-details">
+                                <h4>البريد الإلكتروني</h4>
+                                <a href="mailto:info@weekup-medical.com">info@weekup-medical.com</a>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="whatsapp-box">
+                        <p>أو تواصل معنا مباشرة عبر واتساب لسرعة الرد:</p>
+                        <a href="https://wa.me/201000000000" target="_blank" rel="noopener noreferrer" class="btn-whatsapp">
+                            <i class="fa-brands fa-whatsapp"></i> تواصل عبر واتساب
+                        </a>
+                    </div>
+                </div>
+                
+                <div class="contact-form-container">
+                    <div class="contact-form">
+                        <h3>أرسل استفسارك</h3>
+                        <form id="main-contact-form" action="#" method="POST" onsubmit="event.preventDefault(); submitContactForm();">
+                            <div class="form-group">
+                                <label for="inquiry-type">نوع الاستفسار</label>
+                                <select id="inquiry-type" name="inquiry_type" required onchange="toggleMedicalReport()">
+                                    <option value="" disabled selected>اختر نوع الاستفسار</option>
+                                    <option value="pet-ct">حجز فحص PET-CT</option>
+                                    <option value="consultation">استشارة طبية عامة</option>
+                                    <option value="tourism">برنامج سياحة علاجية متكامل</option>
+                                </select>
+                            </div>
+                            
+                            <div class="form-group">
+                                <label for="fullName">الاسم بالكامل</label>
+                                <input type="text" id="fullName" name="full_name" placeholder="أدخل اسمك بالكامل" required autocomplete="name">
+                            </div>
+                            
+                            <div style="display: flex; gap: 20px; flex-wrap: wrap;">
+                                <div class="form-group" style="flex: 1; min-width: 200px;">
+                                    <label for="phone">رقم الهاتف</label>
+                                    <input type="tel" id="phone" name="phone" placeholder="+20 100 000 0000" required autocomplete="tel">
+                                </div>
+                                <div class="form-group" style="flex: 1; min-width: 200px;">
+                                    <label for="email">البريد الإلكتروني</label>
+                                    <input type="email" id="email" name="email" placeholder="example@domain.com" required autocomplete="email">
+                                </div>
+                            </div>
+                            
+                            <div class="form-group" id="medical-report-group" style="display: none;">
+                                <label for="medical-report">إرفاق تقرير طبي أو روشتة (اختياري)</label>
+                                <input type="file" id="medical-report" name="medical_report" accept=".pdf,.jpg,.png,.jpeg" style="padding: 10px;">
+                                <small style="color: var(--text-muted); display: block; margin-top: 5px;">يساعدنا التقرير في تقديم استشارة وتوجيه أدق.</small>
+                            </div>
+                            
+                            <div class="form-group">
+                                <label for="message">الرسالة أو التفاصيل</label>
+                                <textarea id="message" name="message" rows="4" placeholder="اكتب تفاصيل حالتك أو استفسارك هنا..." required></textarea>
+                            </div>
+                            
+                            <button type="submit" class="btn btn-primary btn-block"><i class="fa-solid fa-paper-plane"></i> إرسال الطلب بشكل آمن</button>
+                            <div id="form-status" style="margin-top: 15px; text-align: center; display: none; font-weight: bold; border-radius: 8px; padding: 10px;"></div>
+                        </form>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <div class="container footer-content">
+            <div class="footer-brand">
+                <h3><i class="fa-solid fa-heart-pulse"></i> Wake Up</h3>
+                <p>شريكك الموثوق في رحلتك نحو التعافي. رواد السياحة العلاجية في مصر.</p>
+            </div>
+            <div class="footer-links">
+                <h4>روابط سريعة</h4>
+                <ul>
+                    <li><a href="index.html">الرئيسية</a></li>
+                    <li><a href="services.html">خدماتنا</a></li>
+                    <li><a href="pet-ct.html">حجز PET-CT</a></li>
+                </ul>
+            </div>
+            <div class="footer-social">
+                <h4>تابعنا</h4>
+                <div class="social-icons">
+                    <a href="#"><i class="fa-brands fa-facebook-f"></i></a>
+                    <a href="#"><i class="fa-brands fa-instagram"></i></a>
+                    <a href="#"><i class="fa-brands fa-twitter"></i></a>
+                </div>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; 2026 Wake Up. جميع الحقوق محفوظة.</p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
